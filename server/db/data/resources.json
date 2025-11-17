@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "resource_001",
+    "type": "crisis_hotline",
+    "name": "National Suicide Prevention Helpline",
+    "number": "111",
+    "description": "24/7 crisis support in India",
+    "locale": "india",
+    "priority": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "resource_002",
+    "type": "crisis_hotline",
+    "name": "State Mansik Swasthya Helpline",
+    "number": "104",
+    "description": "Uttar Pradesh mental health support",
+    "locale": "uttar_pradesh",
+    "priority": 2,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "resource_003",
+    "type": "crisis_hotline",
+    "name": "KIRAN Mental Health Helpline",
+    "number": "1800-599-0019",
+    "description": "National mental health rehabilitation helpline",
+    "locale": "india",
+    "priority": 3,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "resource_004",
+    "type": "crisis_hotline",
+    "name": "Vandrevala Foundation",
+    "number": "9999666555",
+    "description": "24/7 mental health support",
+    "locale": "india",
+    "priority": 4,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "resource_005",
+    "type": "emergency_contact",
+    "name": "Emergency Services",
+    "number": "108",
+    "description": "Emergency ambulance and police services",
+    "locale": "india",
+    "priority": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "resource_006",
+    "type": "crisis_hotline",
+    "name": "iCall Psychosocial Helpline",
+    "number": "9152987821",
+    "description": "Professional mental health counseling",
+    "locale": "india",
+    "priority": 5,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  }
+]

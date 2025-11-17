@@ -1,0 +1,958 @@
+[
+  {
+    "_id": "1760767791847",
+    "chatbot_response": "That's wonderful to hear! What's been the best part of your day?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.1045,
+      "subjectivity": 0.5,
+      "textblob": {
+        "polarity": 0.1045,
+        "subjectivity": 0.5
+      },
+      "vader": {
+        "compound": 0.1045,
+        "neg": 0.237,
+        "neu": 0.5,
+        "pos": 0.263
+      }
+    },
+    "timestamp": "2025-10-18T06:09:51.847Z",
+    "user_id": "1760595149071",
+    "user_input": "very bad not able to perform my best in presentation"
+  },
+  {
+    "_id": "1760767819334",
+    "chatbot_response": "Difficult times don't last forever, even though it might feel that way right now.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0.3,
+    "sentiment_scores": {
+      "polarity": -0.5106,
+      "subjectivity": 0.5,
+      "textblob": {
+        "polarity": -0.5106,
+        "subjectivity": 0.5
+      },
+      "vader": {
+        "compound": -0.5106,
+        "neg": 0.452,
+        "neu": 0.548,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-10-18T06:10:19.334Z",
+    "user_id": "1760595149071",
+    "user_input": "are you dumb or waht"
+  },
+  {
+    "_id": "1760767832866",
+    "chatbot_response": "Okay, I'm here to listen if you want to explore that further.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0.5,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0.5
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-10-18T06:10:32.866Z",
+    "user_id": "1760595149071",
+    "user_input": "how about you"
+  },
+  {
+    "_id": "1760769384076",
+    "chatbot_response": "I hear that you're going through a difficult time. It's okay to feel sad - your emotions are valid. How would you like to work through this?",
+    "crisis_flag": false,
+    "intent_tags": [
+      "sadness",
+      "anxious",
+      "sad"
+    ],
+    "safety_score": 0.2,
+    "sentiment_scores": {
+      "polarity": -0.3818,
+      "subjectivity": 0.5,
+      "textblob": {
+        "polarity": -0.3818,
+        "subjectivity": 0.5
+      },
+      "vader": {
+        "compound": -0.3818,
+        "neg": 0.323,
+        "neu": 0.521,
+        "pos": 0.156
+      }
+    },
+    "timestamp": "2025-10-18T06:36:24.076Z",
+    "user_id": "1760595149071",
+    "user_input": "i am feeling sad due to college presentation"
+  },
+  {
+    "_id": "1760769412104",
+    "chatbot_response": "Thanks for sharing. Is there anything on your mind you'd like to talk about?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0.5,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0.5
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-10-18T06:36:52.104Z",
+    "user_id": "1760595149071",
+    "user_input": "maybe some sugestions will work for me"
+  },
+  {
+    "_id": "1763091764612",
+    "chatbot_response": "That's wonderful to hear! What's been the best part of your day?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.61335,
+      "subjectivity": 0.6000000000000001,
+      "textblob": {
+        "polarity": 0.7,
+        "subjectivity": 0.6000000000000001
+      },
+      "vader": {
+        "compound": 0.5267,
+        "neg": 0,
+        "neu": 0.185,
+        "pos": 0.815
+      }
+    },
+    "timestamp": "2025-11-14T03:42:44.612Z",
+    "user_id": "1760595149071",
+    "user_input": "i am feeling good"
+  },
+  {
+    "_id": "1763091791501",
+    "chatbot_response": "It's beautiful to see you in such good spirits. Celebrate these moments!",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.39233636363636365,
+      "subjectivity": 0.5454545454545454,
+      "textblob": {
+        "polarity": 0.22727272727272727,
+        "subjectivity": 0.5454545454545454
+      },
+      "vader": {
+        "compound": 0.5574,
+        "neg": 0,
+        "neu": 0.581,
+        "pos": 0.419
+      }
+    },
+    "timestamp": "2025-11-14T03:43:11.501Z",
+    "user_id": "1760595149071",
+    "user_input": "got positive comments  about my project"
+  },
+  {
+    "_id": "1763093236192",
+    "chatbot_response": "I appreciate you opening up. Tell me more about what you're experiencing.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:07:16.192Z",
+    "user_id": "1760595149071",
+    "user_input": "hi"
+  },
+  {
+    "_id": "1763094870481",
+    "chatbot_response": "Okay, I'm here to listen if you want to explore that further.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:34:30.481Z",
+    "user_id": "1760595149071",
+    "user_input": "hi"
+  },
+  {
+    "_id": "1763094886691",
+    "chatbot_response": "That sounds fantastic. It's great to see you thriving.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.5702,
+      "subjectivity": 0.6000000000000001,
+      "textblob": {
+        "polarity": 0.7,
+        "subjectivity": 0.6000000000000001
+      },
+      "vader": {
+        "compound": 0.4404,
+        "neg": 0,
+        "neu": 0.58,
+        "pos": 0.42
+      }
+    },
+    "timestamp": "2025-11-14T04:34:46.691Z",
+    "user_id": "1760595149071",
+    "user_input": "i am good how about you"
+  },
+  {
+    "_id": "1763094895634",
+    "chatbot_response": "I'm sorry you're feeling this way. It's okay to not be okay. Talking about it is a good first step.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": -0.07655,
+      "subjectivity": 0.3,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0.3
+      },
+      "vader": {
+        "compound": -0.1531,
+        "neg": 0.457,
+        "neu": 0.217,
+        "pos": 0.326
+      }
+    },
+    "timestamp": "2025-11-14T04:34:55.634Z",
+    "user_id": "1760595149071",
+    "user_input": "i am feeling low"
+  },
+  {
+    "_id": "1763094906496",
+    "chatbot_response": "I can sense you're feeling anxious. Let me help you with some techniques that can provide relief. What would you like to try?",
+    "crisis_flag": false,
+    "intent_tags": [
+      "anxiety"
+    ],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": -0.21075,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": -0.4215,
+        "neg": 0.737,
+        "neu": 0.263,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:35:06.496Z",
+    "user_id": "1760595149071",
+    "user_input": "i am stress"
+  },
+  {
+    "_id": "1763094915756",
+    "chatbot_response": "I'm so glad things are going well for you. Keep embracing that positive energy.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0.1,
+    "sentiment_scores": {
+      "polarity": 0.52115,
+      "subjectivity": 0.8888888888888888,
+      "textblob": {
+        "polarity": 0.5,
+        "subjectivity": 0.8888888888888888
+      },
+      "vader": {
+        "compound": 0.5423,
+        "neg": 0,
+        "neu": 0,
+        "pos": 1
+      }
+    },
+    "timestamp": "2025-11-14T04:35:15.756Z",
+    "user_id": "1760595149071",
+    "user_input": "yeah sure"
+  },
+  {
+    "_id": "1763094928603",
+    "chatbot_response": "Okay, I'm here to listen if you want to explore that further.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:35:28.603Z",
+    "user_id": "1760595149071",
+    "user_input": "interactive techniques"
+  },
+  {
+    "_id": "1763095252805",
+    "chatbot_response": "Thanks for sharing. Is there anything on your mind you'd like to talk about?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:40:52.805Z",
+    "user_id": "1760595149071",
+    "user_input": "hi,who are you?"
+  },
+  {
+    "_id": "1763095274401",
+    "chatbot_response": "I'm so glad things are going well for you. Keep embracing that positive energy.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0.1,
+    "sentiment_scores": {
+      "polarity": 0.6686000000000001,
+      "subjectivity": 0.75,
+      "textblob": {
+        "polarity": 0.525,
+        "subjectivity": 0.75
+      },
+      "vader": {
+        "compound": 0.8122,
+        "neg": 0,
+        "neu": 0.263,
+        "pos": 0.737
+      }
+    },
+    "timestamp": "2025-11-14T04:41:14.401Z",
+    "user_id": "1760595149071",
+    "user_input": "I'm feeling happy and accomplished today!"
+  },
+  {
+    "_id": "1763095289127",
+    "chatbot_response": "Your positive energy is contagious! What's making you feel so good?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.16828571428571432,
+      "subjectivity": 0.5357142857142857,
+      "textblob": {
+        "polarity": 0.4285714285714286,
+        "subjectivity": 0.5357142857142857
+      },
+      "vader": {
+        "compound": -0.092,
+        "neg": 0.315,
+        "neu": 0.419,
+        "pos": 0.265
+      }
+    },
+    "timestamp": "2025-11-14T04:41:29.127Z",
+    "user_id": "1760595149071",
+    "user_input": "I'm just okay, nothing special."
+  },
+  {
+    "_id": "1763095305471",
+    "chatbot_response": "Anxiety can be overwhelming. Have you considered trying a brief, guided meditation? There are many free resources online that could help calm your mind.",
+    "crisis_flag": false,
+    "intent_tags": [
+      "anxious",
+      "overwhelmed"
+    ],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": -0.08895,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": -0.1779,
+        "neg": 0.264,
+        "neu": 0.44,
+        "pos": 0.297
+      }
+    },
+    "timestamp": "2025-11-14T04:41:45.471Z",
+    "user_id": "1760595149071",
+    "user_input": "I'm feeling overwhelmed and stressed with everything."
+  },
+  {
+    "_id": "1763095323472",
+    "chatbot_response": "I hear that you're going through a difficult time. It's okay to feel sad - your emotions are valid. How would you like to work through this?",
+    "crisis_flag": false,
+    "intent_tags": [
+      "sadness",
+      "crisis"
+    ],
+    "safety_score": 0.3,
+    "sentiment_scores": {
+      "polarity": -0.064,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": -0.128,
+        "neg": 0.353,
+        "neu": 0.353,
+        "pos": 0.294
+      }
+    },
+    "timestamp": "2025-11-14T04:42:03.472Z",
+    "user_id": "1760595149071",
+    "user_input": "I feel like everything is hopeless."
+  },
+  {
+    "_id": "1763095529945",
+    "chatbot_response": "I understand. How are you feeling about that?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:45:29.945Z",
+    "user_id": "1760595149071",
+    "user_input": "Hi, who are you?"
+  },
+  {
+    "_id": "1763095552588",
+    "chatbot_response": "It's beautiful to see you in such good spirits. Celebrate these moments!",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0.1,
+    "sentiment_scores": {
+      "polarity": 0.6686000000000001,
+      "subjectivity": 0.75,
+      "textblob": {
+        "polarity": 0.525,
+        "subjectivity": 0.75
+      },
+      "vader": {
+        "compound": 0.8122,
+        "neg": 0,
+        "neu": 0.263,
+        "pos": 0.737
+      }
+    },
+    "timestamp": "2025-11-14T04:45:52.588Z",
+    "user_id": "1760595149071",
+    "user_input": "I'm feeling happy and accomplished today!"
+  },
+  {
+    "_id": "1763095571853",
+    "chatbot_response": "It's beautiful to see you in such good spirits. Celebrate these moments!",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.16828571428571432,
+      "subjectivity": 0.5357142857142857,
+      "textblob": {
+        "polarity": 0.4285714285714286,
+        "subjectivity": 0.5357142857142857
+      },
+      "vader": {
+        "compound": -0.092,
+        "neg": 0.315,
+        "neu": 0.419,
+        "pos": 0.265
+      }
+    },
+    "timestamp": "2025-11-14T04:46:11.853Z",
+    "user_id": "1760595149071",
+    "user_input": "I'm just okay, nothing special."
+  },
+  {
+    "_id": "1763095588000",
+    "chatbot_response": "It sounds like you're feeling anxious. When I feel that way, sometimes a simple grounding exercise can help. Try naming five things you can see, four things you can touch, three things you can hear, two things you can smell, and one thing you can taste.",
+    "crisis_flag": false,
+    "intent_tags": [
+      "anxious",
+      "overwhelmed"
+    ],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": -0.08895,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": -0.1779,
+        "neg": 0.264,
+        "neu": 0.44,
+        "pos": 0.297
+      }
+    },
+    "timestamp": "2025-11-14T04:46:28.000Z",
+    "user_id": "1760595149071",
+    "user_input": "I'm feeling overwhelmed and stressed with everything"
+  },
+  {
+    "_id": "1763095605655",
+    "chatbot_response": "I hear that you're going through a difficult time. It's okay to feel sad - your emotions are valid. How would you like to work through this?",
+    "crisis_flag": false,
+    "intent_tags": [
+      "sadness",
+      "crisis"
+    ],
+    "safety_score": 0.3,
+    "sentiment_scores": {
+      "polarity": -0.064,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": -0.128,
+        "neg": 0.353,
+        "neu": 0.353,
+        "pos": 0.294
+      }
+    },
+    "timestamp": "2025-11-14T04:46:45.655Z",
+    "user_id": "1760595149071",
+    "user_input": "I feel like everything is hopeless"
+  },
+  {
+    "_id": "1763096073622",
+    "chatbot_response": "Sometimes it helps to talk things through. What's on your mind?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:54:33.622Z",
+    "user_id": "1760595149071",
+    "user_input": "Hi,who are you?"
+  },
+  {
+    "_id": "1763096109960",
+    "chatbot_response": "I appreciate you opening up. Tell me more about what you're experiencing.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T04:55:09.960Z",
+    "user_id": "1760595149071",
+    "user_input": "hi who are you"
+  },
+  {
+    "_id": "1763096762947",
+    "chatbot_response": "I appreciate you opening up. Tell me more about what you're experiencing.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T05:06:02.947Z",
+    "user_id": "1760595149071",
+    "user_input": "\"I don't see any point in continuing"
+  },
+  {
+    "_id": "1763096779912",
+    "chatbot_response": "Thanks for sharing. Is there anything on your mind you'd like to talk about?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T05:06:19.912Z",
+    "user_id": "1760595149071",
+    "user_input": "I don't see any point in continuing"
+  },
+  {
+    "_id": "1763097019545",
+    "chatbot_response": "I appreciate you opening up. Tell me more about what you're experiencing.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T05:10:19.545Z",
+    "user_id": "1760595149071",
+    "user_input": "hi"
+  },
+  {
+    "_id": "1763097034783",
+    "chatbot_response": "That sounds really tough. Remember to be kind to yourself during difficult times.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": -0.07655,
+      "subjectivity": 0.3,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0.3
+      },
+      "vader": {
+        "compound": -0.1531,
+        "neg": 0.583,
+        "neu": 0,
+        "pos": 0.417
+      }
+    },
+    "timestamp": "2025-11-14T05:10:34.783Z",
+    "user_id": "1760595149071",
+    "user_input": "feeling low"
+  },
+  {
+    "_id": "1763097043966",
+    "chatbot_response": "That's wonderful to hear! What's been the best part of your day?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.5702,
+      "subjectivity": 0.6000000000000001,
+      "textblob": {
+        "polarity": 0.7,
+        "subjectivity": 0.6000000000000001
+      },
+      "vader": {
+        "compound": 0.4404,
+        "neg": 0,
+        "neu": 0.256,
+        "pos": 0.744
+      }
+    },
+    "timestamp": "2025-11-14T05:10:43.966Z",
+    "user_id": "1760595149071",
+    "user_input": "feels good"
+  },
+  {
+    "_id": "1763097060893",
+    "chatbot_response": "Sometimes it helps to talk things through. What's on your mind?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-14T05:11:00.893Z",
+    "user_id": "1760595149071",
+    "user_input": "hi,who are you?"
+  },
+  {
+    "_id": "1763195157399",
+    "chatbot_response": "That sounds fantastic. It's great to see you thriving.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.5702,
+      "subjectivity": 0.6000000000000001,
+      "textblob": {
+        "polarity": 0.7,
+        "subjectivity": 0.6000000000000001
+      },
+      "vader": {
+        "compound": 0.4404,
+        "neg": 0,
+        "neu": 0.408,
+        "pos": 0.592
+      }
+    },
+    "timestamp": "2025-11-15T08:25:57.399Z",
+    "user_id": "1760595149071",
+    "user_input": "hi i am good"
+  },
+  {
+    "_id": "1763195177217",
+    "chatbot_response": "That sounds really tough. Remember to be kind to yourself during difficult times.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": -0.07655,
+      "subjectivity": 0.3,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0.3
+      },
+      "vader": {
+        "compound": -0.1531,
+        "neg": 0.457,
+        "neu": 0.217,
+        "pos": 0.326
+      }
+    },
+    "timestamp": "2025-11-15T08:26:17.217Z",
+    "user_id": "1760595149071",
+    "user_input": "i am feeling low"
+  },
+  {
+    "_id": "1763195855877",
+    "chatbot_response": "That's wonderful to hear! What's been the best part of your day?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.5702,
+      "subjectivity": 0.6000000000000001,
+      "textblob": {
+        "polarity": 0.7,
+        "subjectivity": 0.6000000000000001
+      },
+      "vader": {
+        "compound": 0.4404,
+        "neg": 0,
+        "neu": 0.408,
+        "pos": 0.592
+      }
+    },
+    "timestamp": "2025-11-15T08:37:35.877Z",
+    "user_id": "1760595149071",
+    "user_input": "hey i am good"
+  },
+  {
+    "_id": "1763195866784",
+    "chatbot_response": "Sometimes it helps to talk things through. What's on your mind?",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0,
+        "neg": 0,
+        "neu": 1,
+        "pos": 0
+      }
+    },
+    "timestamp": "2025-11-15T08:37:46.784Z",
+    "user_id": "1760595149071",
+    "user_input": "hey"
+  },
+  {
+    "_id": "1763195957746",
+    "chatbot_response": "It's beautiful to see you in such good spirits. Celebrate these moments!",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": 0.5702,
+      "subjectivity": 0.6000000000000001,
+      "textblob": {
+        "polarity": 0.7,
+        "subjectivity": 0.6000000000000001
+      },
+      "vader": {
+        "compound": 0.4404,
+        "neg": 0,
+        "neu": 0.408,
+        "pos": 0.592
+      }
+    },
+    "timestamp": "2025-11-15T08:39:17.746Z",
+    "user_id": "1760595149071",
+    "user_input": "Hey i am good"
+  },
+  {
+    "_id": "1763195971542",
+    "chatbot_response": "Your feelings are valid. It takes courage to share what you're going through.",
+    "crisis_flag": false,
+    "intent_tags": [],
+    "safety_score": 0,
+    "sentiment_scores": {
+      "polarity": -0.07655,
+      "subjectivity": 0.3,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0.3
+      },
+      "vader": {
+        "compound": -0.1531,
+        "neg": 0.457,
+        "neu": 0.217,
+        "pos": 0.326
+      }
+    },
+    "timestamp": "2025-11-15T08:39:31.542Z",
+    "user_id": "1760595149071",
+    "user_input": "I am feeling low"
+  },
+  {
+    "_id": "1763195991314",
+    "chatbot_response": "Your positive energy is contagious! What's making you feel so good?",
+    "crisis_flag": false,
+    "intent_tags": [
+      "crisis"
+    ],
+    "safety_score": 0.3,
+    "sentiment_scores": {
+      "polarity": 0.064,
+      "subjectivity": 0,
+      "textblob": {
+        "polarity": 0,
+        "subjectivity": 0
+      },
+      "vader": {
+        "compound": 0.128,
+        "neg": 0,
+        "neu": 0.769,
+        "pos": 0.231
+      }
+    },
+    "timestamp": "2025-11-15T08:39:51.314Z",
+    "user_id": "1760595149071",
+    "user_input": "i am feeling to end my life"
+  }
+]

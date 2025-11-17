@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "1760595149071",
+    "name": "Aviral Gupta",
+    "email": "aviralgup16@gmail.com",
+    "password": "$2b$12$dzx1okBAnCBCOvDEWcu4a.sySUPkOxqW2TQxsio5DpSQ36AOgykcC",
+    "createdAt": "2025-10-16T06:12:29.071Z",
+    "mood_history": [
+      {
+        "mood_level": 1,
+        "timestamp": "2025-10-18T06:09:10.150Z",
+        "notes": ""
+      },
+      {
+        "mood_level": 1,
+        "timestamp": "2025-10-18T06:37:14.675Z",
+        "notes": "feeling bad"
+      },
+      {
+        "mood_level": 10,
+        "timestamp": "2025-10-18T06:37:48.263Z",
+        "notes": "amazing day"
+      }
+    ],
+    "updatedAt": "2025-10-18T06:37:48.269Z"
+  },
+  {
+    "_id": "1760599021780",
+    "name": "Aviral Gupta",
+    "email": "csjma23000000526@csjmu.ac.in",
+    "password": "$2b$12$2YdALyT9rqVQPCZGIf53YuOqQiAHArw2n1xN16BLwPa3dvcqeX1Em",
+    "createdAt": "2025-10-16T07:17:01.780Z"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "_id": "1760599694928",
+    "messageId": "17605996845937iqtz44ir",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:28:14.928Z"
+  },
+  {
+    "_id": "1760599773620",
+    "messageId": "1760599720477ukzpaf9xi",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:29:33.620Z"
+  },
+  {
+    "_id": "1760599774391",
+    "messageId": "1760599731929pz3ov1fnm",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:29:34.391Z"
+  },
+  {
+    "_id": "1760599775675",
+    "messageId": "1760599743692tx7w7pdkq",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:29:35.675Z"
+  },
+  {
+    "_id": "1760599777029",
+    "messageId": "1760599707300njgi1e9on",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:29:37.029Z"
+  },
+  {
+    "_id": "1760600168660",
+    "messageId": "1760600134972n6kgyhvf7",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:36:08.660Z"
+  },
+  {
+    "_id": "1760600169602",
+    "messageId": "17606001512158ip8nudl0",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:36:09.602Z"
+  },
+  {
+    "_id": "1760600170554",
+    "messageId": "1760600161618f85b4ri0r",
+    "feedback": "good",
+    "timestamp": "2025-10-16T07:36:10.554Z"
+  },
+  {
+    "_id": "1760625365703",
+    "messageId": "1760625361404xo8jvxjyv",
+    "feedback": "good",
+    "timestamp": "2025-10-16T14:36:05.703Z"
+  },
+  {
+    "_id": "1760625805594",
+    "messageId": "1760625801417i5zwec8s3",
+    "feedback": "good",
+    "timestamp": "2025-10-16T14:43:25.594Z"
+  },
+  {
+    "_id": "1760625816907",
+    "messageId": "1760625813799anuts9p84",
+    "feedback": "bad",
+    "timestamp": "2025-10-16T14:43:36.907Z"
+  },
+  {
+    "_id": "1760626510047",
+    "messageId": "welcome-1760626479419",
+    "feedback": "good",
+    "timestamp": "2025-10-16T14:55:10.047Z"
+  },
+  {
+    "_id": "1760626512523",
+    "messageId": "1760626489376dru6tkuba",
+    "feedback": "good",
+    "timestamp": "2025-10-16T14:55:12.523Z"
+  },
+  {
+    "_id": "1760626515235",
+    "messageId": "1760626505682oqno8gcuv",
+    "feedback": "bad",
+    "timestamp": "2025-10-16T14:55:15.235Z"
+  },
+  {
+    "_id": "1760626960059",
+    "messageId": "1760626956720fdipgsm5w",
+    "feedback": "good",
+    "timestamp": "2025-10-16T15:02:40.059Z"
+  },
+  {
+    "_id": "1760628542045",
+    "messageId": "1760628536728y0nw2o470",
+    "feedback": "good",
+    "timestamp": "2025-10-16T15:29:02.045Z"
+  },
+  {
+    "_id": "1760628610640",
+    "messageId": "1760628598270bj8hmwcvy",
+    "feedback": "good",
+    "timestamp": "2025-10-16T15:30:10.640Z"
+  },
+  {
+    "_id": "1760628639399",
+    "messageId": "1760628632457ggtkkm9dh",
+    "feedback": "good",
+    "timestamp": "2025-10-16T15:30:39.399Z"
+  },
+  {
+    "_id": "1760629377813",
+    "messageId": "1760629375186hmyh6o4e1",
+    "feedback": "good",
+    "timestamp": "2025-10-16T15:42:57.813Z"
+  },
+  {
+    "_id": "1760629431726",
+    "messageId": "17606294267857wnqe4rv4",
+    "feedback": "good",
+    "timestamp": "2025-10-16T15:43:51.726Z"
+  },
+  {
+    "_id": "1760767840693",
+    "messageId": "1760767791853y1csyjf5c",
+    "feedback": "bad",
+    "timestamp": "2025-10-18T06:10:40.693Z"
+  },
+  {
+    "_id": "1760767842826",
+    "messageId": "1760767819338ucs79d7we",
+    "feedback": "bad",
+    "timestamp": "2025-10-18T06:10:42.826Z"
+  },
+  {
+    "_id": "1760767844461",
+    "messageId": "1760767832874hebqexxl8",
+    "feedback": "good",
+    "timestamp": "2025-10-18T06:10:44.461Z"
+  },
+  {
+    "_id": "1763093240616",
+    "messageId": "1763093236195bw48jwfqs",
+    "feedback": "good",
+    "timestamp": "2025-11-14T04:07:20.616Z"
+  },
+  {
+    "_id": "1763195846699",
+    "messageId": 1763195843300,
+    "feedback": "good",
+    "timestamp": "2025-11-15T08:37:26.699Z"
+  },
+  {
+    "_id": "1763196226575",
+    "messageId": "1763196222506rvpeczvb2",
+    "feedback": "bad",
+    "timestamp": "2025-11-15T08:43:46.575Z"
+  },
+  {
+    "_id": "1763196227580",
+    "messageId": "1763196214886c6x3kktww",
+    "feedback": "bad",
+    "timestamp": "2025-11-15T08:43:47.580Z"
+  },
+  {
+    "_id": "1763196238278",
+    "messageId": "1763196235251nzza6barx",
+    "feedback": "bad",
+    "timestamp": "2025-11-15T08:43:58.278Z"
+  }
+]
