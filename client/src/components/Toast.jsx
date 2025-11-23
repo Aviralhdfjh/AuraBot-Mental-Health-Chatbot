@@ -1,14 +1,6 @@
 import React, { useEffect, useState } from 'react';
 
-/**
- * Toast Notification Component
- * 
- * Features:
- * - Smooth slide-in/slide-out animations
- * - Auto-dismiss after specified duration
- * - Different types (success, error, info)
- * - Responsive positioning
- */
+
 const Toast = ({ message, type = 'success', isVisible, onClose, duration = 3000 }) => {
   const [isAnimating, setIsAnimating] = useState(false);
 
@@ -17,7 +9,7 @@ const Toast = ({ message, type = 'success', isVisible, onClose, duration = 3000 
       setIsAnimating(true);
       const timer = setTimeout(() => {
         setIsAnimating(false);
-        setTimeout(onClose, 300); // Wait for exit animation
+        setTimeout(onClose, 300); 
       }, duration);
 
       return () => clearTimeout(timer);

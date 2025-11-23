@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "_id": "17639093132099ttzubd",
+    "userId": "1760595149071",
+    "text": "Hi my Name is Aviral",
+    "sender": "user",
+    "timestamp": "2025-11-23T14:48:33.209Z"
+  },
+  {
+    "_id": "1763909325072xuvfujt",
+    "userId": "1760595149071",
+    "text": "Thanks for sharing that with me. I'm here and listening. Is there something specific on your mind that you'd like to explore? Sometimes talking things through can help clarify our thoughts and feelings.",
+    "sender": "bot",
+    "sentiment": "Normal",
+    "crisis_flag": false,
+    "safety_score": null,
+    "timestamp": "2025-11-23T14:48:45.072Z"
+  },
+  {
+    "_id": "1763909362225w5a33cp",
+    "userId": "1760595149071",
+    "text": "i am feeling stress about my colelge exams how do i deal with it",
+    "sender": "user",
+    "timestamp": "2025-11-23T14:49:22.225Z"
+  },
+  {
+    "_id": "1763909374295i6cazih",
+    "userId": "1760595149071",
+    "text": "That sounds really tough, and I want you to know I'm here for you. Challenging emotions are part of being human. Have you been able to talk to anyone else about this? Sometimes reaching out to trusted friends, family, or a counselor can make a real difference.",
+    "sender": "bot",
+    "sentiment": "Normal",
+    "crisis_flag": false,
+    "safety_score": null,
+    "timestamp": "2025-11-23T14:49:34.295Z"
+  }
+]

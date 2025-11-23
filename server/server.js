@@ -93,10 +93,12 @@ app.post('/api/v1/chat/process', auth, wrap(async (req, res) => {
   // Save user message
   await storage.createMessage({ userId, text: message, sender: 'user' });
 
-  // Call AI service (Flask) - use the main DCIP endpoint that returns response_text/crisis_flag
+  // Call AI service (Flask) with timeout (max 8 seconds)
   const aiRes = await axios.post('http://localhost:5000/api/v1/chat/process', {
     message,
     user_id: userId
+  }, {
+    timeout: 8000  // 8 second timeout
   });
 
   const botData = aiRes.data || {};
